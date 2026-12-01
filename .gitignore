@@ -1,0 +1,6 @@
+__pycache__/
+filters.sqlite3*
+.env
+
+.venv/
+node_modules/
